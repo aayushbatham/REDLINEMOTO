@@ -1,0 +1,52 @@
+{
+  "name": "RedlineMoto",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "$ignoreUnknownInstances": true,
+      "Shared": {
+        "$path": "src/shared"
+      },
+      "Remotes": {
+        "$className": "Folder",
+        "HelmetRequest": {
+          "$className": "RemoteEvent"
+        },
+        "BikeAction": {
+          "$className": "RemoteEvent"
+        },
+        "BikeState": {
+          "$className": "UnreliableRemoteEvent"
+        },
+        "WeatherRequest": {
+          "$className": "RemoteEvent"
+        },
+        "Lightning": {
+          "$className": "RemoteEvent"
+        }
+      }
+    },
+
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "$ignoreUnknownInstances": true,
+      "Server": {
+        "$path": "src/server"
+      }
+    },
+
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "$ignoreUnknownInstances": true,
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "$ignoreUnknownInstances": true,
+        "Client": {
+          "$path": "src/client"
+        }
+      }
+    }
+  }
+}

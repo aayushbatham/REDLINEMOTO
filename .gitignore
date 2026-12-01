@@ -1,0 +1,13 @@
+# Original downloaded assets (read-only backup, large, not redistributable)
+assets/source/
+# Blender autosave/backup files
+*.blend1
+*.blend2
+# Large binaries: track only after Git LFS is configured
+*.blend
+*.glb
+*.fbx
+assets/export/
+
+# Local Claude Code settings
+.claude/settings.local.json
